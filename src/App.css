@@ -130,14 +130,14 @@ a {
   overflow: var(--overflow);
   box-sizing: border-box;
   padding: var(--space);
-  width: 80vw;
+  width: 100vw;
   display: flex;
   flex-wrap: wrap;
   gap: var(--space);
 }
 
 .poke-card {
-  width: 320px;
+  width: 322px;
   height: 455px;
   padding: 6px;
   box-sizing: border-box;

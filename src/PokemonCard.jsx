@@ -1,7 +1,7 @@
 
 const ImageContainer = (props) => {
   return (
-    <div className="image-container">
+    <div className="img-container">
       <img
         src={props.img}
         className="image"
@@ -33,8 +33,8 @@ const PokemonBasic = (props) => {
   );
 };
 
-const Stat = (props) => <span className="stat">{props.stat}</span>;
-const Value = (props) => <span className="value">{props.value}</span>;
+const Stat = (props) => <p className="stat">{props.stat}</p>;
+const Value = (props) => <p className="value">{props.value}</p>;
 
 const Attributes = (props) => {
   const attributes = Object.entries(props.attributes);
